@@ -301,7 +301,7 @@ a:focus {
 }
 
 .timeline-date {
-  flex: 0 0 120px;
+  flex: 0 0 130px;
   color: var(--muted);
   font-size: 14px;
 }
